@@ -1,0 +1,29 @@
+<h2>{{ include.heading | default: "Releases" }}</h2>
+<div class="jiyeonish jj-releases">
+  <div class="jiyeonish__releases">
+    {% for album in site.data.jj_releases %}
+    <article class="jiyeonish__release">
+      <img class="jiyeonish__cover" src="{{ '/assets/images/' | append: album.cover | relative_url }}" alt="{{ album.title }} cover" loading="lazy" />
+      <div class="jiyeonish__release-content">
+        <h3>{{ album.title }}</h3>
+        {% if album.tracks.size > 1 %}
+        <select class="jj-releases__select" aria-label="Select a track of {{ album.title }}">
+          {% for track in album.tracks %}<option value="{{ track.preview }}">{{ forloop.index }}. {{ track.name }}</option>{% endfor %}
+        </select>
+        {% endif %}
+        <audio class="jiyeonish__player" controls preload="none" src="{{ album.tracks.first.preview }}" aria-label="30-second preview of {{ album.title }}"></audio>
+        <a class="jiyeonish__fallback" href="{{ album.link }}" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div>
+<script>
+  document.querySelectorAll('.jj-releases__select').forEach(function (sel) {
+    sel.addEventListener('change', function () {
+      var audio = sel.parentNode.querySelector('audio');
+      audio.src = sel.value;
+      audio.play();
+    });
+  });
+</script>

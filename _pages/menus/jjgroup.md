@@ -41,6 +41,8 @@ permalink: /jjgroup/
   </div>
 </section>
 
+{% include jj-releases.html heading="Releases" %}
+
 <!-- Media -->
 <div class="jj-compact-section">
   <a href="/media/" style="display: flex; align-items: center; justify-content: flex-start; gap: 0.65em; max-width: 620px; padding: 0.4em 0; text-decoration: none;">

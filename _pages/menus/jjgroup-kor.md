@@ -42,6 +42,8 @@ permalink: /jjgroup/jjgroup-kor
   </div>
 </section>
 
+{% include jj-releases.html heading="발매 음반" %}
+
 <!-- 미디어 -->
 <div class="jj-compact-section">
   <a href="/media/" style="display: flex; align-items: center; justify-content: flex-start; gap: 0.65em; max-width: 620px; padding: 0.4em 0; text-decoration: none;">
