@@ -19,10 +19,16 @@ permalink: /jiyeonish/
   <h2>Releases</h2>
   <div class="jiyeonish__releases">
     <article class="jiyeonish__release">
-      <img class="jiyeonish__cover" src="{{ '/assets/images/jiyeonish_1.png' | relative_url }}" alt="Joyful, Joyful, We Adore Thee cover" />
+      <div class="jiyeonish__release-content">
+        <h3>Auld Lang Syne</h3>
+        <audio class="jiyeonish__player" controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/f7/45/39f7452c-4aa5-f0e5-2d9b-8dc994ee6d70/mzaf_11104279119467350929.plus.aac.p.m4a" aria-label="30-second preview of Auld Lang Syne"></audio>
+        <a class="jiyeonish__fallback" href="https://music.apple.com/us/song/auld-lang-syne-feat-jiyeon-jeon/6840810686" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a>
+      </div>
+    </article>
+    <article class="jiyeonish__release">
       <div class="jiyeonish__release-content">
         <h3>Joyful, Joyful, We Adore Thee</h3>
-        <iframe class="jiyeonish__player" title="Listen to Joyful, Joyful, We Adore Thee on Apple Music" src="https://embed.music.apple.com/kr/album/joyful-joyful-we-adore-thee/6838534127?i=6838534128" height="175" allow="autoplay *; encrypted-media *; clipboard-write" loading="lazy"></iframe>
+        <audio class="jiyeonish__player" controls preload="none" src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/ca/a8/49caa88c-5677-e762-b2a0-4942da1b95d5/mzaf_2551517190788180046.plus.aac.p.m4a" aria-label="30-second preview of Joyful, Joyful, We Adore Thee"></audio>
         <a class="jiyeonish__fallback" href="https://music.apple.com/kr/album/joyful-joyful-we-adore-thee/6838534127?i=6838534128" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a>
       </div>
     </article>
