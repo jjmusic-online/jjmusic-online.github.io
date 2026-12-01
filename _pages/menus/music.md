@@ -4,6 +4,7 @@ title: "Recordings"
 permalink: /music/
 ---
 
+{% include jj-releases.html heading="Releases" %}
 
 ## As Leader 
 
