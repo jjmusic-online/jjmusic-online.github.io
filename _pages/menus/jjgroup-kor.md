@@ -44,6 +44,14 @@ permalink: /jjgroup/jjgroup-kor
 
 {% include jj-releases.html heading="발매 음반" %}
 
+<!-- 월간 지연이씨 -->
+<div class="jj-compact-section">
+  <a href="/jiyeonish/" style="display: block; max-width: 620px; padding: 0.4em 0; text-decoration: none;">
+    <strong style="display: block; font-size: 1.6em; line-height: 1.2;">월간 지연이씨 (Monthly Jiyeonish)</strong>
+    <span style="display: block; margin-top: 0.35em;">매월 만나는 지연이씨의 새로운 음악</span>
+  </a>
+</div>
+
 <!-- 미디어 -->
 <div class="jj-compact-section">
   <a href="/media/" style="display: flex; align-items: center; justify-content: flex-start; gap: 0.65em; max-width: 620px; padding: 0.4em 0; text-decoration: none;">
