@@ -6,6 +6,29 @@ permalink: /music/
 
 {% include jj-releases.html heading="Releases" %}
 
+## Monthly Jiyeonish (월간 지연이씨)
+
+<div class="jiyeonish jj-releases">
+  <div class="jiyeonish__releases">
+    <article class="jiyeonish__release">
+      <div class="jiyeonish__release-content">
+        <h3>Auld Lang Syne</h3>
+        <iframe class="jj-releases__spotify" src="https://open.spotify.com/embed/track/4ohdg09nOyjELUYrgFe4S1" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Auld Lang Syne on Spotify"></iframe>
+        <a class="jiyeonish__fallback" href="https://open.spotify.com/track/4ohdg09nOyjELUYrgFe4S1" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+      </div>
+    </article>
+    <article class="jiyeonish__release">
+      <div class="jiyeonish__release-content">
+        <h3>Joyful, Joyful, We Adore Thee</h3>
+        <iframe class="jj-releases__spotify" src="https://open.spotify.com/embed/track/3MVvWDaRgg2qWUpfDA89vh" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Joyful, Joyful, We Adore Thee on Spotify"></iframe>
+        <a class="jiyeonish__fallback" href="https://open.spotify.com/track/3MVvWDaRgg2qWUpfDA89vh" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+      </div>
+    </article>
+  </div>
+</div>
+
+<p><a href="{{ '/jiyeonish/' | relative_url }}">Monthly Jiyeonish →</a></p>
+
 ## As Leader 
 
 ### Journey Together (2025.12)
