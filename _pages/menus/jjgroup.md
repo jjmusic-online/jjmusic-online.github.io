@@ -154,6 +154,8 @@ permalink: /jjgroup/
           <strong>JJ Group</strong> — <em>Breathing Berlin</em> Duo Mini Album Release
         </span>
         <span class="homepage-concerts__city"> · Jiyeon Jeon (piano) &amp; Jung Sang E (bass) · Scheduled for release</span>
+        <a href="#" class="homepage-concerts__info-toggle" onclick="this.nextElementSibling.classList.toggle('is-visible');return false;">More Details</a>
+        <span class="homepage-concerts__info"><a href="/assets/images/Breathing%20Berlin%20Artwork.png" target="_blank" rel="noopener"><img src="/assets/images/Breathing%20Berlin%20Artwork.png" alt="Breathing Berlin album cover" style="display: block; width: 100%; max-width: 260px; height: auto; margin-top: 12px; border-radius: 4px;" /></a></span>
       </span>
     </li>
     <li class="homepage-concerts__item">
