@@ -41,7 +41,7 @@ permalink: /jjgroup/
   </div>
 </section>
 
-{% include jj-releases.html heading="Releases" %}
+{% include jj-releases.html heading="Releases" featured=true %}
 
 <!-- Monthly Jiyeonish -->
 <div class="jj-compact-section">

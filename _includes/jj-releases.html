@@ -1,4 +1,5 @@
 <h2>{{ include.heading | default: "Releases" }}</h2>
+{% if include.featured %}{% include breathing-berlin.html lang=include.lang %}{% endif %}
 <div class="jiyeonish jj-releases">
   <div class="jiyeonish__releases">
     {% for album in site.data.jj_releases %}

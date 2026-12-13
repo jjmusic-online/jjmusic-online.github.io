@@ -42,7 +42,7 @@ permalink: /jjgroup/jjgroup-kor
   </div>
 </section>
 
-{% include jj-releases.html heading="발매 음반" %}
+{% include jj-releases.html heading="발매 음반" featured=true lang="ko" %}
 
 <!-- 월간 지연이씨 -->
 <div class="jj-compact-section">
