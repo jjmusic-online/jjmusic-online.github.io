@@ -149,12 +149,12 @@ permalink: /jjgroup/jjgroup-kor
 <div class="homepage-concerts">
   <ul class="homepage-concerts__list">
     <li class="homepage-concerts__item">
-      <span class="homepage-concerts__date">2027년 1월</span>
+      <span class="homepage-concerts__date">2027년 1월 19일</span>
       <span class="homepage-concerts__details">
         <span class="homepage-concerts__venue">
-          <strong>JJ Group</strong> — 듀오 프로젝트 미니 앨범 <em>Breathing Berlin</em> 발매
+          <strong>JJ Group</strong> — 듀오 미니 앨범 <em>Breathing Berlin</em> 발매
         </span>
-        <span class="homepage-concerts__city"> · 발매 예정</span>
+        <span class="homepage-concerts__city"> · 피아노 Jiyeon Jeon · 베이스 Jung Sang E · 발매 예정</span>
       </span>
     </li>
     <li class="homepage-concerts__item">

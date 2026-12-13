@@ -148,12 +148,12 @@ permalink: /jjgroup/
 <div class="homepage-concerts">
   <ul class="homepage-concerts__list">
     <li class="homepage-concerts__item">
-      <span class="homepage-concerts__date">January 2027</span>
+      <span class="homepage-concerts__date">January 19, 2027</span>
       <span class="homepage-concerts__details">
         <span class="homepage-concerts__venue">
-          <strong>JJ Group</strong> — <em>Breathing Berlin</em> Duo Project Mini Album Release
+          <strong>JJ Group</strong> — <em>Breathing Berlin</em> Duo Mini Album Release
         </span>
-        <span class="homepage-concerts__city"> · Scheduled for release</span>
+        <span class="homepage-concerts__city"> · Jiyeon Jeon (piano) &amp; Jung Sang E (bass) · Scheduled for release</span>
       </span>
     </li>
     <li class="homepage-concerts__item">

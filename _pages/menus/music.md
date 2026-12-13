@@ -4,6 +4,16 @@ title: "Recordings"
 permalink: /music/
 ---
 
+## Breathing Berlin — Coming January 19, 2027
+
+<video controls muted loop playsinline preload="metadata" style="width: 100%; max-width: 620px; border-radius: 4px;">
+  <source src="/assets/videos/breathing-berlin-artwork.mp4" type="video/mp4">
+</video>
+
+A duo mini album of five pieces capturing everyday breaths of life while living in Berlin.
+
+**Jiyeon Jeon** — piano · **Jung Sang E** — bass
+
 {% include jj-releases.html heading="Releases" %}
 
 ## Monthly Jiyeonish (월간 지연이씨)
