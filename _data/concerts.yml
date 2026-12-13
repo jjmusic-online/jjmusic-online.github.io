@@ -95,6 +95,13 @@
   venue: "Cafe Nova"
   city: "Berlin"
   time: "8:00 PM"
+  url: "https://www.eventbrite.com/e/seoul-meets-berlin-breathing-berlin-tickets-2006672097261?aff=eswa&utm-source=wa&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=es1-listing-t&bit_userid=${user_id}&appId=lg_srrq&comeFrom=286&artist_event_id=109190420&click_id=SNQwsfpYReK7LwfMLnXOPQ"
+  info: |
+    Seoul Meets Berlin — Breathing Berlin
+
+    Reservation / 예약: <a href="https://www.eventbrite.com/e/seoul-meets-berlin-breathing-berlin-tickets-2006672097261?aff=eswa&utm-source=wa&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=es1-listing-t&bit_userid=${user_id}&appId=lg_srrq&comeFrom=286&artist_event_id=109190420&click_id=SNQwsfpYReK7LwfMLnXOPQ" target="_blank">Eventbrite</a>
+
+    <img src="/assets/images/Breathing%20Berlin%20poster%20banner%20v2.jpg" alt="Seoul Meets Berlin — Breathing Berlin, March 6, 2027 at Cafe Nova" style="display: block; width: 100%; max-width: 260px; height: auto; margin-top: 12px; border-radius: 4px;" />
 - date: 2027-06-25
   title: JJ Group
   hide_title: true
