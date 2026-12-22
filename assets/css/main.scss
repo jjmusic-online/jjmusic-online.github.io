@@ -177,6 +177,13 @@
   grid-template-columns: 1fr 1fr;
   gap: 1.5em;
   margin-bottom: 2em;
+
+  // odd last video: centered on its own row, same width as the others
+  > div:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.75em);
+  }
 }
 
 .homepage-concerts {
@@ -512,6 +519,10 @@
 
   .homepage-videos {
     grid-template-columns: 1fr;
+
+    > div:last-child:nth-child(odd) {
+      width: 100%;
+    }
   }
 
   .homepage-concerts__item {

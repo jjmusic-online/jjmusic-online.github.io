@@ -78,6 +78,9 @@ permalink: /jjgroup/
   <div>
     {% include video id="dbRPcTM5NGg" provider="youtube" %}
   </div>
+  <div>
+    {% include video id="J8UnnAXEFTM" provider="youtube" %}
+  </div>
 </div>
 
 <h3><span class="homepage-concerts__gold">JJ Group</span> <span style="font-size: 0.7em;">Worship</span></h3>
