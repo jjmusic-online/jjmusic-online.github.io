@@ -67,19 +67,22 @@ permalink: /jjgroup/
 
 <div class="homepage-videos">
   <div>
-    {% include video id="Y4aycjElJHE" provider="youtube" %}
+    {% include video id="QVjsWMAU9bk" provider="youtube" %}
   </div>
   <div>
-    {% include video id="tfsjCnQchcA" provider="youtube" %}
+    {% include video id="J8UnnAXEFTM" provider="youtube" %}
   </div>
   <div>
     {% include video id="g60ob9gfv-M" provider="youtube" %}
   </div>
   <div>
-    {% include video id="dbRPcTM5NGg" provider="youtube" %}
+    {% include video id="QxaR9C79qk0" provider="youtube" %}
   </div>
   <div>
-    {% include video id="J8UnnAXEFTM" provider="youtube" %}
+    {% include video id="tfsjCnQchcA" provider="youtube" %}
+  </div>
+  <div>
+    {% include video id="Y4aycjElJHE" provider="youtube" %}
   </div>
 </div>
 
