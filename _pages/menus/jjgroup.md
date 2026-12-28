@@ -90,16 +90,16 @@ permalink: /jjgroup/
 
 <div class="homepage-videos">
   <div>
-    {% include video id="N1gTsEciZ5I" provider="youtube" %}
+    {% include video id="NcW4UQqCHQA" provider="youtube" %}
   </div>
   <div>
     {% include video id="sw1LKL3cYMA" provider="youtube" %}
   </div>
   <div>
-    {% include video id="qfDW6Ca28WM" provider="youtube" %}
+    {% include video id="I2UoSQ36elU" provider="youtube" %}
   </div>
   <div>
-    {% include video id="I2UoSQ36elU" provider="youtube" %}
+    {% include video id="qfDW6Ca28WM" provider="youtube" %}
   </div>
 </div>
 
