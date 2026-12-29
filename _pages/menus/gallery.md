@@ -47,6 +47,10 @@ permalink: /gallery/
 
 <div class="gallery-grid">
 
+  <a href="/assets/images/IMG_8329.JPG">
+    <img src="/assets/images/IMG_8329.JPG" alt="JJ Group live in Seoul" />
+  </a>
+
   <a href="/assets/images/KakaoTalk_Image_2026-12-21-08-32-11_016.jpeg">
     <img src="/assets/images/KakaoTalk_Image_2026-12-21-08-32-11_016.jpeg" alt="JJ Group at b-flat Berlin" />
   </a>
