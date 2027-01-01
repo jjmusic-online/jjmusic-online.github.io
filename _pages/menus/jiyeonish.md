@@ -19,6 +19,14 @@ permalink: /jiyeonish/
   <h2>Releases</h2>
   <div class="jiyeonish__releases">
     <article class="jiyeonish__release">
+      <img class="jiyeonish__cover" src="{{ '/assets/images/jiyeonish_3.jpg' | relative_url }}" alt="Leaning on the Everlasting Arms cover" />
+      <div class="jiyeonish__release-content">
+        <h3>Leaning on the Everlasting Arms</h3>
+        <iframe class="jj-releases__spotify" src="https://open.spotify.com/embed/track/0GcKInBPQtSEfbpaHhnl0S" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Leaning on the Everlasting Arms on Spotify"></iframe>
+        <a class="jiyeonish__fallback" href="https://open.spotify.com/track/0GcKInBPQtSEfbpaHhnl0S" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+      </div>
+    </article>
+    <article class="jiyeonish__release">
       <img class="jiyeonish__cover" src="{{ '/assets/images/jiyeonish_2.png' | relative_url }}" alt="Auld Lang Syne cover" />
       <div class="jiyeonish__release-content">
         <h3>Auld Lang Syne</h3>
